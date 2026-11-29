@@ -7,7 +7,7 @@ Questo file vale per ogni repository di YoZoLabs che non ha un proprio `SECURITY
 **Non aprire una issue pubblica.**
 
 - In un repository **pubblico**: scheda _Security_, pulsante _Report a vulnerability_. La segnalazione resta privata fra te e chi mantiene il repository.
-- In ogni altro caso: scrivi a **junliang.zheng01@gmail.com**.
+- In ogni altro caso: scrivi a **yozolabs.tech@gmail.com**.
 
 Indica come riprodurre il problema, quale repository e quale superficie tocca, e che impatto ha sui dati.
 
